@@ -1,0 +1,16 @@
+{
+ "fetched_utc": "2026-11-30T17:18:52Z",
+ "sources": {
+  "listings.json": {
+   "binance": 3717,
+   "binance_tags": 523,
+   "coinbase": 847,
+   "upbit": 899
+  },
+  "governance.json": 23,
+  "news.json": 110,
+  "categories.json": 782,
+  "dex_trending.json": 60
+ },
+ "warnings": []
+}
