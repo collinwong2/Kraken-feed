@@ -1,0 +1,25 @@
+{
+ "fetched_utc": "2026-12-14T22:57:42Z",
+ "sources": {
+  "cg_markets.json": 500,
+  "cg_categories.json": 1619,
+  "llama_protocols.json": 9249,
+  "llama_chains.json": 426,
+  "llama_fees.json": {
+   "dailyFees": 3469,
+   "dailyRevenue": 3077,
+   "dailyHoldersRevenue": 1430
+  },
+  "llama_dexs.json": {
+   "spot": 1758
+  },
+  "llama_hacks.json": 1406,
+  "llama_stables.json": 217,
+  "l2beat.json": 87,
+  "fear_greed.json": 90,
+  "news.json": 113,
+  "github.json": 25
+ },
+ "errors": [],
+ "warnings": []
+}
