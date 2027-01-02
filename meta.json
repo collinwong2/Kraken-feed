@@ -1,0 +1,13 @@
+{
+ "fetched_utc": "2027-01-02T08:31:16Z",
+ "finished_utc": "2027-01-02T08:38:19Z",
+ "kraken_server_time": "Sat, 02 Jan 27 08:31:16 +0000",
+ "kraken_unixtime": 1798878676,
+ "ticker_pairs": 670,
+ "ohlc_pairs": 162,
+ "h4_pairs": 162,
+ "ohlc_requested": 162,
+ "not_on_kraken": [],
+ "not_online": {},
+ "errors": []
+}
